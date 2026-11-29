@@ -4333,3 +4333,5 @@ date,total_records_reported,rows_written,shortfall,status,note,checked_at
 2026-11-26,49806,49774,32,ok,"grid rendered 49774 rows vs 49806 reported — known upstream row-numbering gaps, not a scraping error",2026-11-26T19:37:18+00:00
 2026-11-27,42821,42802,19,ok,"grid rendered 42802 rows vs 42821 reported — known upstream row-numbering gaps, not a scraping error",2026-11-27T19:29:20+00:00
 2026-11-28,,0,,no_data,,2026-11-28T18:14:57+00:00
+2026-11-28,,0,,no_data,,2026-11-29T18:41:51+00:00
+2026-11-29,,0,,no_data,,2026-11-29T18:42:00+00:00
