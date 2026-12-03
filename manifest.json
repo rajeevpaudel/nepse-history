@@ -1200,11 +1200,19 @@
     "notes": "row-count shortfall=22"
   },
   "2026-12-02": {
-    "source": "missing",
-    "status": "pending",
+    "source": "merolagani",
+    "status": "failed",
     "row_count": 0,
-    "fetched_at": "2026-12-02T07:58:29+00:00",
+    "fetched_at": "2026-12-03T12:36:54+00:00",
     "retries": 0,
-    "notes": "nepse did not return this date; no data yet today \u2014 will retry next run"
+    "notes": "merolagani error: HTTPSConnectionPool(host='merolagani.com', port=443): Max retries exceeded with url: /Floorsheet.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='merolagani.com', port=443) at 0x7d26b0d82c60>, 'Connection to merolagani.com timed out. (connect timeout=30)'))"
+  },
+  "2026-12-03": {
+    "source": "nepse",
+    "status": "ok",
+    "row_count": 35886,
+    "fetched_at": "2026-12-03T12:33:39+00:00",
+    "retries": 0,
+    "notes": ""
   }
 }

@@ -1196,3 +1196,12 @@ log section — let the script own it.
 - Latest date with data in this run: 2026-12-01
 - Dates with row-count shortfall (see data/discrepancies.csv): 2026-12-01
 
+### 2026-12-03T12:36:54+00:00 — run_daily (2026-12-03)
+
+- Dates processed: 2
+- OK: 1
+- No data (holiday/out of range): 0
+- Errors: 1
+- Latest date with data in this run: 2026-12-03
+- Failed dates (need re-run): 2026-12-02
+
