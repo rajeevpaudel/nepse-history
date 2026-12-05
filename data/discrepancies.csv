@@ -4342,3 +4342,4 @@ date,total_records_reported,rows_written,shortfall,status,note,checked_at
 2026-12-02,,0,,error,"HTTPSConnectionPool(host='merolagani.com', port=443): Max retries exceeded with url: /Floorsheet.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='merolagani.com', port=443) at 0x7d26b0d82c60>, 'Connection to merolagani.com timed out. (connect timeout=30)'))",2026-12-03T12:36:54+00:00
 2026-12-02,48001,47955,46,ok,"grid rendered 47955 rows vs 48001 reported — known upstream row-numbering gaps, not a scraping error",2026-12-04T19:02:47+00:00
 2026-12-04,39930,39902,28,ok,"grid rendered 39902 rows vs 39930 reported — known upstream row-numbering gaps, not a scraping error",2026-12-04T19:03:46+00:00
+2026-12-05,,0,,no_data,,2026-12-05T18:46:54+00:00
