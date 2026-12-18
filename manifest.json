@@ -1326,5 +1326,13 @@
     "fetched_at": "2026-12-17T16:31:26+00:00",
     "retries": 0,
     "notes": ""
+  },
+  "2026-12-18": {
+    "source": "nepse",
+    "status": "ok",
+    "row_count": 29992,
+    "fetched_at": "2026-12-18T16:14:14+00:00",
+    "retries": 0,
+    "notes": ""
   }
 }
