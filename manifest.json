@@ -1344,11 +1344,19 @@
     "notes": "no session (holiday/weekend or out of archive range)"
   },
   "2026-12-20": {
-    "source": "missing",
-    "status": "pending",
+    "source": "merolagani",
+    "status": "failed",
     "row_count": 0,
-    "fetched_at": "2026-12-20T15:42:12+00:00",
+    "fetched_at": "2026-12-21T19:52:14+00:00",
     "retries": 0,
-    "notes": "nepse did not return this date; no data yet today \u2014 will retry next run"
+    "notes": "merolagani error: HTTPSConnectionPool(host='merolagani.com', port=443): Max retries exceeded with url: /Floorsheet.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='merolagani.com', port=443) at 0x7f8becd0c0e0>, 'Connection to merolagani.com timed out. (connect timeout=30)'))"
+  },
+  "2026-12-21": {
+    "source": "merolagani",
+    "status": "failed",
+    "row_count": 0,
+    "fetched_at": "2026-12-21T19:55:29+00:00",
+    "retries": 0,
+    "notes": "nepse did not return this date; merolagani error: HTTPSConnectionPool(host='merolagani.com', port=443): Max retries exceeded with url: /Floorsheet.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='merolagani.com', port=443) at 0x7f8be9406a50>, 'Connection to merolagani.com timed out. (connect timeout=30)'))"
   }
 }
