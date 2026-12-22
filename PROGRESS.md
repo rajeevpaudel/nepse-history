@@ -1348,3 +1348,12 @@ log section — let the script own it.
 - Errors: 2
 - Failed dates (need re-run): 2026-12-20, 2026-12-21
 
+### 2026-12-22T17:34:50+00:00 — run_daily (2026-12-22)
+
+- Dates processed: 3
+- OK: 2
+- No data (holiday/out of range): 1
+- Errors: 0
+- Latest date with data in this run: 2026-12-22
+- Dates with row-count shortfall (see data/discrepancies.csv): 2026-12-21, 2026-12-22
+
