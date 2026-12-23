@@ -1366,5 +1366,13 @@
     "fetched_at": "2026-12-22T17:34:50+00:00",
     "retries": 0,
     "notes": "nepse did not return this date; row-count shortfall=27"
+  },
+  "2026-12-23": {
+    "source": "merolagani",
+    "status": "ok",
+    "row_count": 42322,
+    "fetched_at": "2026-12-23T17:15:29+00:00",
+    "retries": 0,
+    "notes": "nepse did not return this date; row-count shortfall=17"
   }
 }
