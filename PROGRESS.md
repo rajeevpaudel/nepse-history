@@ -1418,3 +1418,11 @@ log section — let the script own it.
 - No data (holiday/out of range): 1
 - Errors: 0
 
+### 2026-12-31T17:53:24+00:00 — run_daily (2026-12-31)
+
+- Dates processed: 2
+- OK: 1
+- No data (holiday/out of range): 1
+- Errors: 0
+- Latest date with data in this run: 2026-12-31
+
